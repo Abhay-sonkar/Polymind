@@ -1,6 +1,6 @@
 # PolyMind
 
-A full-stack AI chat app built with the MERN stack, using [OpenRouter](https://openrouter.ai) to access multiple LLMs from one interface. Built as a personal project to go past tutorial-level CRUD work — auth, persistence, rate limiting, retrieval-augmented generation, and working with LLM APIs directly.
+A full-stack AI chat app built with the MERN stack and Fast API, using [OpenRouter](https://openrouter.ai) to access multiple LLMs from one interface. Built as a personal project to go past tutorial-level CRUD work — auth, persistence, rate limiting, retrieval-augmented generation, and working with LLM APIs directly.
 
 ## Live Demo
 
